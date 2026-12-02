@@ -224,11 +224,59 @@ export const en: Dictionary = {
   common: {
     home: "Back to the home page",
   },
+  accountDeletion: {
+    title: "Account deletion — Pape Mosque",
+    description:
+      "How to delete your Pape Mosque app account: in the app or by email. What is deleted, and what is kept and for how long.",
+    eyebrow: "Pape Mosque app",
+    heading: "Delete your account and data",
+    intro:
+      "This page explains how to delete your account, and the data linked to it, in the Pape Mosque app developed by Canadian Turkish Islamic Trust. Deletion cannot be undone.",
+    appLabel: "App",
+    developerLabel: "Developer",
+    howTitle: "How to delete",
+    inAppTitle: "In the app",
+    inAppBadge: "Immediate",
+    inAppSteps: [
+      "Open the Pape Mosque app and sign in to your account.",
+      "Go to Profile → Settings → Delete account.",
+      "Type DELETE to confirm and tap “Delete my account”.",
+    ],
+    inAppNote: "Your account is deleted right away and you are signed out.",
+    emailTitle: "By email",
+    emailBadge: "Within 30 days",
+    emailIntro: "If you can't get into the app, write to us from your account's email address:",
+    emailToLabel: "To",
+    emailSubjectLabel: "Subject",
+    emailNote:
+      "The mosque deletes your account within 30 days of receiving your request and confirms by email. Sending it from the account's address lets us check that the account is yours.",
+    emailButton: "Write the email",
+    deletedTitle: "What is deleted",
+    deleted: [
+      { title: "Your account", text: "Your sign-in details (email and password). If you signed in with Apple, the app's Apple sign-in is also revoked." },
+      { title: "Your profile", text: "Your name, email address, phone number and date of birth." },
+      { title: "Your event registrations", text: "Your answers to registration forms, and the name and contact details stored with them." },
+      { title: "Marriage service", text: "Your application and any documents you uploaded (CV, etc.). These are deleted before the account." },
+      { title: "Notification device", text: "The link between this device's notification registration and your account." },
+    ],
+    keptTitle: "What is kept, and for how long",
+    kept: [
+      { title: "Donation records", text: "Donations are made on our website through Stripe, not in the app, and are not linked to your app account. Donation and receipt records are kept by Stripe and the mosque as Canadian tax rules require.", period: "6 years" },
+      { title: "Database backups", text: "Deleted data can remain for a short time in automatic database backups, which are removed on their own.", period: "Up to 7 days" },
+      { title: "Event attendance counts", text: "Attendance and view counts for events you registered for remain as numbers only, without your name.", period: "Anonymous" },
+      { title: "Settings on your device", text: "Prayer notification settings are stored only on your device and are not linked to your account.", period: "Until you remove the app" },
+    ],
+    withoutAccount:
+      "The app keeps working without an account: prayer times, events and announcements are all available signed out.",
+    privacyLink: "Privacy policy",
+    contactTitle: "Questions",
+  },
   footer: {
     copyright: "© 2026 Turkish Islamic Center Canada · Pape Mosque",
     announcements: "Announcements",
     donate: "Donate",
     privacy: "Privacy",
+    accountDeletion: "Account deletion",
     instagram: "Instagram",
   },
 };

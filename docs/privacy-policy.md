@@ -82,7 +82,7 @@ Prayer times are provided by the Turkish Presidency of Religious Affairs (Diyane
 
 ## Deleting your account
 
-You can delete your account at any time directly within the app, from **Profile → Delete account**. This permanently deletes your account and its personal data. If you signed in with Apple, we also revoke the Apple sign-in token for the app. Deletion cannot be undone.
+You can delete your account at any time directly within the app, from **Profile → Settings → Delete account**. This permanently deletes your account and its personal data. If you signed in with Apple, we also revoke the Apple sign-in token for the app. Deletion cannot be undone. You can also ask us by email, and our [account deletion page](https://papemosque.ca/en/hesap-sil) lists exactly what is deleted and what is kept.
 
 ## Data retention
 
@@ -189,7 +189,7 @@ Namaz vakitleri, Diyanet İşleri Başkanlığı takvimi tarafından sağlanır 
 
 ## Hesabınızı silme
 
-Hesabınızı istediğiniz zaman doğrudan uygulama içinden **Profil → Hesabı sil** yolundan silebilirsiniz. Bu işlem hesabınızı ve hesabınıza ait kişisel verileri kalıcı olarak siler. Apple ile giriş yaptıysanız, uygulamaya ait Apple giriş token'ını da iptal ederiz. Silme işlemi geri alınamaz.
+Hesabınızı istediğiniz zaman doğrudan uygulama içinden **Profil → Ayarlar → Hesabı sil** yolundan silebilirsiniz. Bu işlem hesabınızı ve hesabınıza ait kişisel verileri kalıcı olarak siler. Apple ile giriş yaptıysanız, uygulamaya ait Apple giriş token'ını da iptal ederiz. Silme işlemi geri alınamaz. Silme talebinizi e-postayla da iletebilirsiniz; [hesap silme sayfamız](https://papemosque.ca/hesap-sil) nelerin silindiğini ve nelerin saklandığını tek tek gösterir.
 
 ## Veri saklama
 
@@ -296,7 +296,7 @@ Les heures de prière proviennent du calendrier de la Présidence des affaires r
 
 ## Suppression de votre compte
 
-Vous pouvez supprimer votre compte à tout moment directement dans l'application, à partir de **Profil → Supprimer le compte**. Cette action supprime définitivement votre compte et ses données personnelles. Si vous vous êtes connecté avec Apple, nous révoquons aussi le jeton de connexion Apple de l'application. La suppression est irréversible.
+Vous pouvez supprimer votre compte à tout moment directement dans l'application, à partir de **Profil → Paramètres → Supprimer le compte**. Cette action supprime définitivement votre compte et ses données personnelles. Si vous vous êtes connecté avec Apple, nous révoquons aussi le jeton de connexion Apple de l'application. La suppression est irréversible. Vous pouvez aussi nous en faire la demande par courriel ; notre [page de suppression du compte](https://papemosque.ca/fr/hesap-sil) détaille ce qui est supprimé et ce qui est conservé.
 
 ## Conservation des données
 

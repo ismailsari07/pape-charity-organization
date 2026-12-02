@@ -1,4 +1,5 @@
 import { Fragment } from "react";
+import Link from "next/link";
 import { getDict } from "@/lib/i18n";
 import type { Lang } from "@/lib/i18n/config";
 import { pageMetadata } from "@/lib/seo/pageMetadata";
@@ -166,9 +167,10 @@ function English() {
       <H2>Deleting your account</H2>
       <P>
         You can delete your account at any time directly within the app, from{" "}
-        <span className="font-bold text-pm-text">Profile → Delete account</span>. This permanently deletes your account and its
+        <span className="font-bold text-pm-text">Profile → Settings → Delete account</span>. This permanently deletes your account and its
         personal data. If you signed in with Apple, we also revoke the Apple sign-in token for the app. Deletion
-        cannot be undone.
+        cannot be undone. You can also ask us by email, and our{" "}
+        <Link href="/en/hesap-sil" className="text-pm-mint transition-colors hover:text-pm-mint-hover">account deletion page</Link> lists exactly what is deleted and what is kept.
       </P>
 
       <H2>Data retention</H2>
@@ -330,9 +332,10 @@ function Turkish() {
       <H2>Hesabınızı silme</H2>
       <P>
         Hesabınızı istediğiniz zaman doğrudan uygulama içinden{" "}
-        <span className="font-bold text-pm-text">Profil → Hesabı sil</span> yolundan silebilirsiniz. Bu işlem hesabınızı ve
+        <span className="font-bold text-pm-text">Profil → Ayarlar → Hesabı sil</span> yolundan silebilirsiniz. Bu işlem hesabınızı ve
         hesabınıza ait kişisel verileri kalıcı olarak siler. Apple ile giriş yaptıysanız, uygulamaya ait Apple giriş
-        token&apos;ını da iptal ederiz. Silme işlemi geri alınamaz.
+        token&apos;ını da iptal ederiz. Silme işlemi geri alınamaz. Silme talebinizi e-postayla da iletebilirsiniz;{" "}
+        <Link href="/hesap-sil" className="text-pm-mint transition-colors hover:text-pm-mint-hover">hesap silme sayfamız</Link> nelerin silindiğini ve nelerin saklandığını tek tek gösterir.
       </P>
 
       <H2>Veri saklama</H2>
@@ -497,9 +500,10 @@ function French() {
       <H2>Suppression de votre compte</H2>
       <P>
         Vous pouvez supprimer votre compte à tout moment directement dans l&apos;application, à partir de{" "}
-        <span className="font-bold text-pm-text">Profil → Supprimer le compte</span>. Cette action supprime définitivement votre compte et
+        <span className="font-bold text-pm-text">Profil → Paramètres → Supprimer le compte</span>. Cette action supprime définitivement votre compte et
         ses données personnelles. Si vous vous êtes connecté avec Apple, nous révoquons aussi le jeton de connexion Apple de
-        l&apos;application. La suppression est irréversible.
+        l&apos;application. La suppression est irréversible. Vous pouvez aussi nous en faire la demande par courriel ; notre{" "}
+        <Link href="/fr/hesap-sil" className="text-pm-mint transition-colors hover:text-pm-mint-hover">page de suppression du compte</Link> détaille ce qui est supprimé et ce qui est conservé.
       </P>
 
       <H2>Conservation des données</H2>
