@@ -46,7 +46,7 @@ function English() {
   return (
     <div id="english" lang="en" className="flex flex-col gap-3 scroll-mt-24">
       <h1 className="text-[40px] leading-tight font-extrabold tracking-[-1px] text-pm-text md:text-[48px]" {...reveal("right")}>Privacy Policy — Pape Mosque App</h1>
-      <p className="text-[15px] font-bold text-pm-mint">Last updated: 19 October 2026</p>
+      <p className="text-[15px] font-bold text-pm-mint">Last updated: 2 December 2026</p>
 
       <P>
         This Privacy Policy explains how the Pape Mosque mobile application (&quot;the app&quot;), provided by the
@@ -211,7 +211,7 @@ function Turkish() {
   return (
     <div id="turkce" lang="tr" className="flex flex-col gap-3 scroll-mt-24">
       <h1 className="text-[40px] leading-tight font-extrabold tracking-[-1px] text-pm-text md:text-[48px]" {...reveal("right")}>Gizlilik Politikası — Pape Camii Uygulaması</h1>
-      <p className="text-[15px] font-bold text-pm-mint">Son güncelleme: 19 Ekim 2026</p>
+      <p className="text-[15px] font-bold text-pm-mint">Son güncelleme: 2 Aralık 2026</p>
 
       <P>
         Bu Gizlilik Politikası, Kanada Türk İslam Vakfı (Pape Camii) (&quot;biz&quot;) tarafından sağlanan Pape Camii
@@ -376,7 +376,7 @@ function French() {
   return (
     <div id="francais" lang="fr" className="flex flex-col gap-3 scroll-mt-24">
       <h1 className="text-[40px] leading-tight font-extrabold tracking-[-1px] text-pm-text md:text-[48px]" {...reveal("right")}>Politique de confidentialité — Application de la mosquée Pape</h1>
-      <p className="text-[15px] font-bold text-pm-mint">Dernière mise à jour : 19 octobre 2026</p>
+      <p className="text-[15px] font-bold text-pm-mint">Dernière mise à jour : 2 décembre 2026</p>
 
       <P>
         La présente politique de confidentialité explique comment l&apos;application mobile de la mosquée Pape

@@ -11,6 +11,9 @@ type Props = { params: Promise<{ lang: string }> };
 // text, no sign-in or form. What it says is deleted follows the app's
 // delete-account Edge Function (youth-toronto supabase/functions/delete-account):
 // marriage files and row first, then the auth user, with the profile by cascade.
+// From the pape-admin migrations: event_registrations cascade away in full (no
+// count is kept); push_devices.user_id is set null, so the device keeps general
+// notifications; event view counts are per device, never per account.
 // The privacy page (/privacy) and docs/privacy-policy.md must stay in step.
 
 const EMAIL = "info@papecami.com";

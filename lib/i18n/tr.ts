@@ -259,7 +259,7 @@ export const tr = {
     deleted: [
       { title: "Hesabınız", text: "Giriş bilgileriniz (e-posta ve şifre). Apple ile giriş yaptıysanız uygulamanın Apple bağlantısı da iptal edilir." },
       { title: "Profiliniz", text: "Adınız, e-posta adresiniz, telefon numaranız ve doğum tarihiniz." },
-      { title: "Etkinlik kayıtlarınız", text: "Kayıt formlarına verdiğiniz cevaplar ve kayıtlarla birlikte tutulan adınız ve iletişim bilgileriniz." },
+      { title: "Etkinlik kayıtlarınız", text: "Kayıtlarınızın tamamı: kayıt formlarına verdiğiniz cevaplar ve kayıtlarla birlikte tutulan adınız ve iletişim bilgileriniz. Kayıtlarınız etkinliğin listesinden ve kayıt sayısından çıkar." },
       { title: "Evlilik hizmeti", text: "Başvurunuz ve yüklediğiniz belgeler (CV vb.). Bunlar hesaptan önce silinir." },
       { title: "Bildirim cihazı", text: "Bu cihazın bildirim kaydının hesabınızla olan bağlantısı." },
     ],
@@ -267,7 +267,7 @@ export const tr = {
     kept: [
       { title: "Bağış kayıtları", text: "Bağışlar uygulamada değil, web sitemizde Stripe ile yapılır ve uygulama hesabına bağlı değildir. Bağış ve makbuz kayıtları Kanada vergi kuralları gereği Stripe ve cami tarafından saklanır.", period: "6 yıl" },
       { title: "Veritabanı yedekleri", text: "Silinen veriler, otomatik veritabanı yedeklerinde kısa bir süre daha kalabilir; bu yedekler kendiliğinden silinir.", period: "En fazla 7 gün" },
-      { title: "Etkinlik katılım sayıları", text: "Önceden kaydolduğunuz etkinliklerin katılım ve görüntülenme sayıları, adınız olmadan yalnızca sayı olarak kalır.", period: "İsimsiz" },
+      { title: "Etkinlik görüntülenme sayıları", text: "Etkinliklerin görüntülenme sayıları cihaz başına tutulur ve hiçbir zaman hesabınıza bağlı değildir; yalnızca sayı olarak kalır.", period: "İsimsiz" },
       { title: "Cihazınızdaki ayarlar", text: "Namaz bildirimi ayarları yalnızca cihazınızda tutulur, hesabınıza bağlı değildir.", period: "Uygulamayı silene kadar" },
     ],
     withoutAccount:

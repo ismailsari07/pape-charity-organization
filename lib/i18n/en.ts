@@ -255,7 +255,7 @@ export const en: Dictionary = {
     deleted: [
       { title: "Your account", text: "Your sign-in details (email and password). If you signed in with Apple, the app's Apple sign-in is also revoked." },
       { title: "Your profile", text: "Your name, email address, phone number and date of birth." },
-      { title: "Your event registrations", text: "Your answers to registration forms, and the name and contact details stored with them." },
+      { title: "Your event registrations", text: "Your registrations in full: your answers to registration forms and the name and contact details stored with them. They are removed from the event's list and its registration count." },
       { title: "Marriage service", text: "Your application and any documents you uploaded (CV, etc.). These are deleted before the account." },
       { title: "Notification device", text: "The link between this device's notification registration and your account." },
     ],
@@ -263,7 +263,7 @@ export const en: Dictionary = {
     kept: [
       { title: "Donation records", text: "Donations are made on our website through Stripe, not in the app, and are not linked to your app account. Donation and receipt records are kept by Stripe and the mosque as Canadian tax rules require.", period: "6 years" },
       { title: "Database backups", text: "Deleted data can remain for a short time in automatic database backups, which are removed on their own.", period: "Up to 7 days" },
-      { title: "Event attendance counts", text: "Attendance and view counts for events you registered for remain as numbers only, without your name.", period: "Anonymous" },
+      { title: "Event view counts", text: "Event view counts are recorded per device and are never linked to your account; they remain as numbers only.", period: "Anonymous" },
       { title: "Settings on your device", text: "Prayer notification settings are stored only on your device and are not linked to your account.", period: "Until you remove the app" },
     ],
     withoutAccount:

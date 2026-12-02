@@ -255,7 +255,7 @@ export const fr: Dictionary = {
     deleted: [
       { title: "Votre compte", text: "Vos identifiants de connexion (courriel et mot de passe). Si vous vous êtes connecté avec Apple, la connexion Apple de l'application est aussi révoquée." },
       { title: "Votre profil", text: "Votre nom, votre courriel, votre numéro de téléphone et votre date de naissance." },
-      { title: "Vos inscriptions aux événements", text: "Vos réponses aux formulaires d'inscription, ainsi que le nom et les coordonnées conservés avec elles." },
+      { title: "Vos inscriptions aux événements", text: "Vos inscriptions au complet : vos réponses aux formulaires d'inscription, ainsi que le nom et les coordonnées conservés avec elles. Elles sont retirées de la liste de l'événement et de son nombre d'inscriptions." },
       { title: "Service du mariage", text: "Votre demande et les documents que vous avez transmis (CV, etc.). Ils sont supprimés avant le compte." },
       { title: "Appareil de notification", text: "Le lien entre l'inscription aux notifications de cet appareil et votre compte." },
     ],
@@ -263,7 +263,7 @@ export const fr: Dictionary = {
     kept: [
       { title: "Dossiers de dons", text: "Les dons se font sur notre site Web avec Stripe, pas dans l'application, et ne sont pas liés à votre compte. Les dossiers de dons et de reçus sont conservés par Stripe et la mosquée, comme l'exigent les règles fiscales canadiennes.", period: "6 ans" },
       { title: "Sauvegardes de la base de données", text: "Les données supprimées peuvent rester peu de temps dans les sauvegardes automatiques de la base de données, qui s'effacent d'elles-mêmes.", period: "7 jours au plus" },
-      { title: "Nombres de participants", text: "Les nombres de participants et de vues des événements auxquels vous vous êtes inscrit restent, seulement comme des nombres, sans votre nom.", period: "Anonyme" },
+      { title: "Nombres de vues des événements", text: "Les nombres de vues des événements sont comptés par appareil et ne sont jamais liés à votre compte ; ils restent seulement comme des nombres.", period: "Anonyme" },
       { title: "Réglages sur votre appareil", text: "Les réglages des notifications de prière sont conservés uniquement sur votre appareil et ne sont pas liés à votre compte.", period: "Jusqu'à la suppression de l'application" },
     ],
     withoutAccount:

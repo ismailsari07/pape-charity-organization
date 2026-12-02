@@ -3,7 +3,7 @@
 
 # Privacy Policy — Pape Mosque App
 
-**Last updated: 19 October 2026**
+**Last updated: 2 December 2026**
 
 This Privacy Policy explains how the Pape Mosque mobile application ("the app"), provided by the Turkish Islamic Center Canada (Pape Camii) / Kanada Türk İslam Vakfı ("we", "us"), handles your information.
 
@@ -110,7 +110,7 @@ If you have any questions about this Privacy Policy, contact us at:
 
 # Gizlilik Politikası — Pape Camii Uygulaması
 
-**Son güncelleme: 19 Ekim 2026**
+**Son güncelleme: 2 Aralık 2026**
 
 Bu Gizlilik Politikası, Kanada Türk İslam Vakfı (Pape Camii) ("biz") tarafından sağlanan Pape Camii mobil uygulamasının ("uygulama") bilgilerinizi nasıl işlediğini açıklar.
 
@@ -217,7 +217,7 @@ Bu Gizlilik Politikası hakkında sorularınız varsa bize ulaşın:
 
 # Politique de confidentialité — Application de la mosquée Pape
 
-**Dernière mise à jour : 19 octobre 2026**
+**Dernière mise à jour : 2 décembre 2026**
 
 La présente politique de confidentialité explique comment l'application mobile de la mosquée Pape (« l'application »), offerte par le Centre islamique turc du Canada (Pape Camii) / Kanada Türk İslam Vakfı (« nous »), traite vos renseignements.
 
