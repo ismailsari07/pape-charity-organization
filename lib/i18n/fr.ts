@@ -224,11 +224,59 @@ export const fr: Dictionary = {
   common: {
     home: "Retourner à l'accueil",
   },
+  accountDeletion: {
+    title: "Suppression du compte — Pape Mosque",
+    description:
+      "Comment supprimer votre compte de l'application Pape Mosque : dans l'application ou par courriel. Ce qui est supprimé, ce qui est conservé et pour combien de temps.",
+    eyebrow: "Application Pape Mosque",
+    heading: "Supprimer votre compte et vos données",
+    intro:
+      "Cette page explique comment supprimer votre compte, et les données qui y sont liées, dans l'application Pape Mosque développée par Canadian Turkish Islamic Trust. La suppression est irréversible.",
+    appLabel: "Application",
+    developerLabel: "Développeur",
+    howTitle: "Comment supprimer",
+    inAppTitle: "Dans l'application",
+    inAppBadge: "Immédiat",
+    inAppSteps: [
+      "Ouvrez l'application Pape Mosque et connectez-vous à votre compte.",
+      "Allez dans Profil → Paramètres → Supprimer le compte.",
+      "Tapez SUPPRIMER pour confirmer, puis touchez « Supprimer mon compte ».",
+    ],
+    inAppNote: "Votre compte est supprimé immédiatement et vous êtes déconnecté.",
+    emailTitle: "Par courriel",
+    emailBadge: "Sous 30 jours",
+    emailIntro: "Si vous ne pouvez pas accéder à l'application, écrivez-nous depuis l'adresse courriel de votre compte :",
+    emailToLabel: "À",
+    emailSubjectLabel: "Objet",
+    emailNote:
+      "La mosquée supprime votre compte dans les 30 jours suivant la réception de votre demande et vous le confirme par courriel. L'envoyer depuis l'adresse du compte nous permet de vérifier qu'il vous appartient.",
+    emailButton: "Rédiger le courriel",
+    deletedTitle: "Ce qui est supprimé",
+    deleted: [
+      { title: "Votre compte", text: "Vos identifiants de connexion (courriel et mot de passe). Si vous vous êtes connecté avec Apple, la connexion Apple de l'application est aussi révoquée." },
+      { title: "Votre profil", text: "Votre nom, votre courriel, votre numéro de téléphone et votre date de naissance." },
+      { title: "Vos inscriptions aux événements", text: "Vos inscriptions au complet : vos réponses aux formulaires d'inscription, ainsi que le nom et les coordonnées conservés avec elles. Elles sont retirées de la liste de l'événement et de son nombre d'inscriptions." },
+      { title: "Service du mariage", text: "Votre demande et les documents que vous avez transmis (CV, etc.). Ils sont supprimés avant le compte." },
+      { title: "Appareil de notification", text: "Le lien entre l'inscription aux notifications de cet appareil et votre compte." },
+    ],
+    keptTitle: "Ce qui est conservé, et pour combien de temps",
+    kept: [
+      { title: "Dossiers de dons", text: "Les dons se font sur notre site Web avec Stripe, pas dans l'application, et ne sont pas liés à votre compte. Les dossiers de dons et de reçus sont conservés par Stripe et la mosquée, comme l'exigent les règles fiscales canadiennes.", period: "6 ans" },
+      { title: "Sauvegardes de la base de données", text: "Les données supprimées peuvent rester peu de temps dans les sauvegardes automatiques de la base de données, qui s'effacent d'elles-mêmes.", period: "7 jours au plus" },
+      { title: "Nombres de vues des événements", text: "Les nombres de vues des événements sont comptés par appareil et ne sont jamais liés à votre compte ; ils restent seulement comme des nombres.", period: "Anonyme" },
+      { title: "Réglages sur votre appareil", text: "Les réglages des notifications de prière sont conservés uniquement sur votre appareil et ne sont pas liés à votre compte.", period: "Jusqu'à la suppression de l'application" },
+    ],
+    withoutAccount:
+      "L'application fonctionne aussi sans compte : horaires de prière, événements et annonces restent accessibles.",
+    privacyLink: "Politique de confidentialité",
+    contactTitle: "Questions",
+  },
   footer: {
     copyright: "© 2026 Centre islamique turc du Canada · Mosquée Pape",
     announcements: "Annonces",
     donate: "Faire un don",
     privacy: "Confidentialité",
+    accountDeletion: "Suppression du compte",
     instagram: "Instagram",
   },
 };
