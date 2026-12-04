@@ -25,26 +25,5 @@ export async function GET(request: NextRequest) {
   }
 }
 
-// POST method for Resend webhook
-// TODO: Remove POST method if not needed
-export async function POST(request: NextRequest) {
-  try {
-    const body = await request.json();
-    const { email } = body;
-
-    if (!email) {
-      return NextResponse.json({ error: "Email is required" }, { status: 400 });
-    }
-
-    const success = await unsubscribeByEmail(email);
-
-    if (!success) {
-      return NextResponse.json({ error: "Failed to unsubscribe" }, { status: 500 });
-    }
-
-    return NextResponse.json({ success: true, message: "Successfully unsubscribed" }, { status: 200 });
-  } catch (error) {
-    console.error("Unsubscribe error:", error);
-    return NextResponse.json({ error: "Something went wrong" }, { status: 500 });
-  }
-}
+// POST was removed (2026-12-03): it unsubscribed any address it was given, with no token.
+// Emails sent from the panel use /abonelik/cik and POST /api/abonelik/cik (token-based).

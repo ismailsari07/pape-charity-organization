@@ -1,8 +1,9 @@
 import "server-only";
 import { createAdminClient } from "@/lib/supabase/admin";
 
-// Server-only subscriber write for the public unsubscribe flow
-// (/api/unsubscribe, linked from emails already sent). It runs for anonymous
+// Server-only subscriber write for the legacy GET /api/unsubscribe?email=.
+// Emails sent from the panel use the token flow instead (/abonelik/cik,
+// lib/unsubscribe/). It runs for anonymous
 // visitors, so it uses the service-role client: anon has no access to
 // public.subscribers. The newsletter signup form was removed in the redesign.
 
