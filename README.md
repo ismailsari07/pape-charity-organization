@@ -9,8 +9,9 @@ Public website of Pape Camii · Kanada Türk İslam Vakfı (Next.js on Vercel).
 - **Text:** every UI string is in `lib/i18n/{tr,en,fr}.ts`. Turkish is at the root, English under `/en`, French under `/fr` (`middleware.ts`, `lib/i18n/config.ts`).
 - **Must keep working:** the prayer refresh cron (`/api/prayer/refresh`,
   `vercel.json`), `/api/prayer/today`, Stripe donations (`/donation`,
-  `/api/checkout`, `/api/stripe-webhook`), `/api/unsubscribe`, `/privacy`,
-  `/announcements`.
+  `/api/checkout`, `/api/stripe-webhook`), email unsubscribe (`/abonelik/cik`,
+  `/api/abonelik/cik`), `/email/logo.png`, `/privacy`, `/announcements`.
+- **Notes for code sessions:** `CLAUDE.md`.
 - **Design reference:** `docs/design/website-home/index.html`.
 
 ```bash
