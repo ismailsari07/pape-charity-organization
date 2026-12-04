@@ -26,6 +26,9 @@ export default function Footer({ features, links, lang }: { features: Features; 
           <Link href={localePath(lang, "/privacy")} className={linkClass}>
             {t.footer.privacy}
           </Link>
+          <Link href={localePath(lang, "/hesap-sil")} className={linkClass}>
+            {t.footer.accountDeletion}
+          </Link>
           {/* Only when the panel has a link (Content → Links → Instagram). */}
           {links.instagram && (
             <a href={links.instagram} target="_blank" rel="noopener noreferrer" className={linkClass}>

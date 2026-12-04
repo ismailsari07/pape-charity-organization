@@ -1,4 +1,5 @@
 import { Fragment } from "react";
+import Link from "next/link";
 import { getDict } from "@/lib/i18n";
 import type { Lang } from "@/lib/i18n/config";
 import { pageMetadata } from "@/lib/seo/pageMetadata";
@@ -45,7 +46,7 @@ function English() {
   return (
     <div id="english" lang="en" className="flex flex-col gap-3 scroll-mt-24">
       <h1 className="text-[40px] leading-tight font-extrabold tracking-[-1px] text-pm-text md:text-[48px]" {...reveal("right")}>Privacy Policy — Pape Mosque App</h1>
-      <p className="text-[15px] font-bold text-pm-mint">Last updated: 19 October 2026</p>
+      <p className="text-[15px] font-bold text-pm-mint">Last updated: 2 December 2026</p>
 
       <P>
         This Privacy Policy explains how the Pape Mosque mobile application (&quot;the app&quot;), provided by the
@@ -166,9 +167,10 @@ function English() {
       <H2>Deleting your account</H2>
       <P>
         You can delete your account at any time directly within the app, from{" "}
-        <span className="font-bold text-pm-text">Profile → Delete account</span>. This permanently deletes your account and its
+        <span className="font-bold text-pm-text">Profile → Settings → Delete account</span>. This permanently deletes your account and its
         personal data. If you signed in with Apple, we also revoke the Apple sign-in token for the app. Deletion
-        cannot be undone.
+        cannot be undone. You can also ask us by email, and our{" "}
+        <Link href="/en/hesap-sil" className="text-pm-mint transition-colors hover:text-pm-mint-hover">account deletion page</Link> lists exactly what is deleted and what is kept.
       </P>
 
       <H2>Data retention</H2>
@@ -209,7 +211,7 @@ function Turkish() {
   return (
     <div id="turkce" lang="tr" className="flex flex-col gap-3 scroll-mt-24">
       <h1 className="text-[40px] leading-tight font-extrabold tracking-[-1px] text-pm-text md:text-[48px]" {...reveal("right")}>Gizlilik Politikası — Pape Camii Uygulaması</h1>
-      <p className="text-[15px] font-bold text-pm-mint">Son güncelleme: 19 Ekim 2026</p>
+      <p className="text-[15px] font-bold text-pm-mint">Son güncelleme: 2 Aralık 2026</p>
 
       <P>
         Bu Gizlilik Politikası, Kanada Türk İslam Vakfı (Pape Camii) (&quot;biz&quot;) tarafından sağlanan Pape Camii
@@ -330,9 +332,10 @@ function Turkish() {
       <H2>Hesabınızı silme</H2>
       <P>
         Hesabınızı istediğiniz zaman doğrudan uygulama içinden{" "}
-        <span className="font-bold text-pm-text">Profil → Hesabı sil</span> yolundan silebilirsiniz. Bu işlem hesabınızı ve
+        <span className="font-bold text-pm-text">Profil → Ayarlar → Hesabı sil</span> yolundan silebilirsiniz. Bu işlem hesabınızı ve
         hesabınıza ait kişisel verileri kalıcı olarak siler. Apple ile giriş yaptıysanız, uygulamaya ait Apple giriş
-        token&apos;ını da iptal ederiz. Silme işlemi geri alınamaz.
+        token&apos;ını da iptal ederiz. Silme işlemi geri alınamaz. Silme talebinizi e-postayla da iletebilirsiniz;{" "}
+        <Link href="/hesap-sil" className="text-pm-mint transition-colors hover:text-pm-mint-hover">hesap silme sayfamız</Link> nelerin silindiğini ve nelerin saklandığını tek tek gösterir.
       </P>
 
       <H2>Veri saklama</H2>
@@ -373,7 +376,7 @@ function French() {
   return (
     <div id="francais" lang="fr" className="flex flex-col gap-3 scroll-mt-24">
       <h1 className="text-[40px] leading-tight font-extrabold tracking-[-1px] text-pm-text md:text-[48px]" {...reveal("right")}>Politique de confidentialité — Application de la mosquée Pape</h1>
-      <p className="text-[15px] font-bold text-pm-mint">Dernière mise à jour : 19 octobre 2026</p>
+      <p className="text-[15px] font-bold text-pm-mint">Dernière mise à jour : 2 décembre 2026</p>
 
       <P>
         La présente politique de confidentialité explique comment l&apos;application mobile de la mosquée Pape
@@ -497,9 +500,10 @@ function French() {
       <H2>Suppression de votre compte</H2>
       <P>
         Vous pouvez supprimer votre compte à tout moment directement dans l&apos;application, à partir de{" "}
-        <span className="font-bold text-pm-text">Profil → Supprimer le compte</span>. Cette action supprime définitivement votre compte et
+        <span className="font-bold text-pm-text">Profil → Paramètres → Supprimer le compte</span>. Cette action supprime définitivement votre compte et
         ses données personnelles. Si vous vous êtes connecté avec Apple, nous révoquons aussi le jeton de connexion Apple de
-        l&apos;application. La suppression est irréversible.
+        l&apos;application. La suppression est irréversible. Vous pouvez aussi nous en faire la demande par courriel ; notre{" "}
+        <Link href="/fr/hesap-sil" className="text-pm-mint transition-colors hover:text-pm-mint-hover">page de suppression du compte</Link> détaille ce qui est supprimé et ce qui est conservé.
       </P>
 
       <H2>Conservation des données</H2>

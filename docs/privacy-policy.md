@@ -3,7 +3,7 @@
 
 # Privacy Policy — Pape Mosque App
 
-**Last updated: 19 October 2026**
+**Last updated: 2 December 2026**
 
 This Privacy Policy explains how the Pape Mosque mobile application ("the app"), provided by the Turkish Islamic Center Canada (Pape Camii) / Kanada Türk İslam Vakfı ("we", "us"), handles your information.
 
@@ -82,7 +82,7 @@ Prayer times are provided by the Turkish Presidency of Religious Affairs (Diyane
 
 ## Deleting your account
 
-You can delete your account at any time directly within the app, from **Profile → Delete account**. This permanently deletes your account and its personal data. If you signed in with Apple, we also revoke the Apple sign-in token for the app. Deletion cannot be undone.
+You can delete your account at any time directly within the app, from **Profile → Settings → Delete account**. This permanently deletes your account and its personal data. If you signed in with Apple, we also revoke the Apple sign-in token for the app. Deletion cannot be undone. You can also ask us by email, and our [account deletion page](https://papemosque.ca/en/hesap-sil) lists exactly what is deleted and what is kept.
 
 ## Data retention
 
@@ -110,7 +110,7 @@ If you have any questions about this Privacy Policy, contact us at:
 
 # Gizlilik Politikası — Pape Camii Uygulaması
 
-**Son güncelleme: 19 Ekim 2026**
+**Son güncelleme: 2 Aralık 2026**
 
 Bu Gizlilik Politikası, Kanada Türk İslam Vakfı (Pape Camii) ("biz") tarafından sağlanan Pape Camii mobil uygulamasının ("uygulama") bilgilerinizi nasıl işlediğini açıklar.
 
@@ -189,7 +189,7 @@ Namaz vakitleri, Diyanet İşleri Başkanlığı takvimi tarafından sağlanır 
 
 ## Hesabınızı silme
 
-Hesabınızı istediğiniz zaman doğrudan uygulama içinden **Profil → Hesabı sil** yolundan silebilirsiniz. Bu işlem hesabınızı ve hesabınıza ait kişisel verileri kalıcı olarak siler. Apple ile giriş yaptıysanız, uygulamaya ait Apple giriş token'ını da iptal ederiz. Silme işlemi geri alınamaz.
+Hesabınızı istediğiniz zaman doğrudan uygulama içinden **Profil → Ayarlar → Hesabı sil** yolundan silebilirsiniz. Bu işlem hesabınızı ve hesabınıza ait kişisel verileri kalıcı olarak siler. Apple ile giriş yaptıysanız, uygulamaya ait Apple giriş token'ını da iptal ederiz. Silme işlemi geri alınamaz. Silme talebinizi e-postayla da iletebilirsiniz; [hesap silme sayfamız](https://papemosque.ca/hesap-sil) nelerin silindiğini ve nelerin saklandığını tek tek gösterir.
 
 ## Veri saklama
 
@@ -217,7 +217,7 @@ Bu Gizlilik Politikası hakkında sorularınız varsa bize ulaşın:
 
 # Politique de confidentialité — Application de la mosquée Pape
 
-**Dernière mise à jour : 19 octobre 2026**
+**Dernière mise à jour : 2 décembre 2026**
 
 La présente politique de confidentialité explique comment l'application mobile de la mosquée Pape (« l'application »), offerte par le Centre islamique turc du Canada (Pape Camii) / Kanada Türk İslam Vakfı (« nous »), traite vos renseignements.
 
@@ -296,7 +296,7 @@ Les heures de prière proviennent du calendrier de la Présidence des affaires r
 
 ## Suppression de votre compte
 
-Vous pouvez supprimer votre compte à tout moment directement dans l'application, à partir de **Profil → Supprimer le compte**. Cette action supprime définitivement votre compte et ses données personnelles. Si vous vous êtes connecté avec Apple, nous révoquons aussi le jeton de connexion Apple de l'application. La suppression est irréversible.
+Vous pouvez supprimer votre compte à tout moment directement dans l'application, à partir de **Profil → Paramètres → Supprimer le compte**. Cette action supprime définitivement votre compte et ses données personnelles. Si vous vous êtes connecté avec Apple, nous révoquons aussi le jeton de connexion Apple de l'application. La suppression est irréversible. Vous pouvez aussi nous en faire la demande par courriel ; notre [page de suppression du compte](https://papemosque.ca/fr/hesap-sil) détaille ce qui est supprimé et ce qui est conservé.
 
 ## Conservation des données
 

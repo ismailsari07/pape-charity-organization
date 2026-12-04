@@ -25,6 +25,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     "/iletisim",
     "/donation",
     "/privacy",
+    "/hesap-sil",
     ...announcements.map((a) => `/announcements/${a.id}`),
     ...news.map((n) => `/haberler/${n.id}`),
   ];

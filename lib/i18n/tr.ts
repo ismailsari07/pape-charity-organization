@@ -210,6 +210,10 @@ export const tr = {
     note: "Artık bizden e-posta duyuruları almayacaksınız.",
     help: "Bir yanlışlık olduğunu düşünüyorsanız lütfen bizimle iletişime geçin.",
   },
+  account: {
+    confirmedTitle: "E-postanız onaylandı",
+    confirmedText: "Uygulamaya dönüp giriş yapabilirsiniz.",
+  },
   optOut: {
     metaTitle: "E-posta listesinden çık",
     confirmTitle: "Pape Camii e-posta listesinden çıkmak istiyor musunuz?",
@@ -242,11 +246,59 @@ export const tr = {
   common: {
     home: "Ana sayfaya dön",
   },
+  accountDeletion: {
+    title: "Hesap silme — Pape Mosque",
+    description:
+      "Pape Mosque uygulamasındaki hesabınızı nasıl silersiniz: uygulama içinden ya da e-postayla. Nelerin silindiği, nelerin ne kadar süre saklandığı.",
+    eyebrow: "Pape Mosque uygulaması",
+    heading: "Hesabınızı ve verilerinizi silme",
+    intro:
+      "Bu sayfa, Canadian Turkish Islamic Trust tarafından geliştirilen Pape Mosque uygulamasındaki hesabınızı ve hesabınıza bağlı verileri nasıl sileceğinizi açıklar. Silme işlemi geri alınamaz.",
+    appLabel: "Uygulama",
+    developerLabel: "Geliştirici",
+    howTitle: "Nasıl silinir",
+    inAppTitle: "Uygulama içinden",
+    inAppBadge: "Hemen silinir",
+    inAppSteps: [
+      "Pape Mosque uygulamasını açın ve hesabınızla giriş yapın.",
+      "Profil → Ayarlar → Hesabı sil adımlarını izleyin.",
+      "Onaylamak için SİL yazın ve “Hesabımı sil”e dokunun.",
+    ],
+    inAppNote: "Hesabınız o anda silinir ve oturumunuz kapanır.",
+    emailTitle: "E-postayla",
+    emailBadge: "30 gün içinde",
+    emailIntro: "Uygulamaya giremiyorsanız, hesabınızın e-posta adresinden bize yazın:",
+    emailToLabel: "Alıcı",
+    emailSubjectLabel: "Konu",
+    emailNote:
+      "Cami, talebinizi aldıktan sonra 30 gün içinde hesabınızı siler ve bunu size e-postayla bildirir. Talebi hesabın e-posta adresinden göndermeniz, hesabın size ait olduğunu doğrulamamızı sağlar.",
+    emailButton: "E-postayı hazırla",
+    deletedTitle: "Silinenler",
+    deleted: [
+      { title: "Hesabınız", text: "Giriş bilgileriniz (e-posta ve şifre). Apple ile giriş yaptıysanız uygulamanın Apple bağlantısı da iptal edilir." },
+      { title: "Profiliniz", text: "Adınız, e-posta adresiniz, telefon numaranız ve doğum tarihiniz." },
+      { title: "Etkinlik kayıtlarınız", text: "Kayıtlarınızın tamamı: kayıt formlarına verdiğiniz cevaplar ve kayıtlarla birlikte tutulan adınız ve iletişim bilgileriniz. Kayıtlarınız etkinliğin listesinden ve kayıt sayısından çıkar." },
+      { title: "Evlilik hizmeti", text: "Başvurunuz ve yüklediğiniz belgeler (CV vb.). Bunlar hesaptan önce silinir." },
+      { title: "Bildirim cihazı", text: "Bu cihazın bildirim kaydının hesabınızla olan bağlantısı." },
+    ],
+    keptTitle: "Saklananlar ve süreleri",
+    kept: [
+      { title: "Bağış kayıtları", text: "Bağışlar uygulamada değil, web sitemizde Stripe ile yapılır ve uygulama hesabına bağlı değildir. Bağış ve makbuz kayıtları Kanada vergi kuralları gereği Stripe ve cami tarafından saklanır.", period: "6 yıl" },
+      { title: "Veritabanı yedekleri", text: "Silinen veriler, otomatik veritabanı yedeklerinde kısa bir süre daha kalabilir; bu yedekler kendiliğinden silinir.", period: "En fazla 7 gün" },
+      { title: "Etkinlik görüntülenme sayıları", text: "Etkinliklerin görüntülenme sayıları cihaz başına tutulur ve hiçbir zaman hesabınıza bağlı değildir; yalnızca sayı olarak kalır.", period: "İsimsiz" },
+      { title: "Cihazınızdaki ayarlar", text: "Namaz bildirimi ayarları yalnızca cihazınızda tutulur, hesabınıza bağlı değildir.", period: "Uygulamayı silene kadar" },
+    ],
+    withoutAccount:
+      "Uygulama hesap olmadan da çalışır: namaz vakitleri, etkinlikler ve duyurular giriş yapmadan kullanılabilir.",
+    privacyLink: "Gizlilik politikası",
+    contactTitle: "Sorularınız için",
+  },
   footer: {
     copyright: "© 2026 Kanada Türk İslam Vakfı · Pape Camii",
     announcements: "Duyurular",
     donate: "Bağış",
     privacy: "Gizlilik",
+    accountDeletion: "Hesap silme",
     instagram: "Instagram",
   },
 };
