@@ -181,3 +181,13 @@ test("page strings exist and differ per language", () => {
   }
   for (const d of [tr, en, fr]) assert.ok(d.doneText.includes("{email}"));
 });
+
+test("the old /unsubscribe link's page has its text in every language", () => {
+  const [tr, en, fr] = LANGS.map((l) => getDict(l).unsubscribe);
+  for (const d of [tr, en, fr]) {
+    for (const v of Object.values(d)) assert.ok(typeof v === "string" && v.trim().length > 0);
+    assert.ok(d.text.includes("Abonelikten çık")); // the label in the current (Turkish) emails
+  }
+  assert.notEqual(en.title, tr.title);
+  assert.notEqual(fr.title, tr.title);
+});

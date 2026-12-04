@@ -201,10 +201,9 @@ export const fr: Dictionary = {
     back: "Toutes les annonces",
   },
   unsubscribe: {
-    title: "Désabonnement effectué",
-    text: (email: string) => `L'adresse ${email} a été retirée de notre liste d'annonces.`,
-    note: "Vous ne recevrez plus nos annonces par courriel.",
-    help: "Si vous croyez qu'il s'agit d'une erreur, veuillez communiquer avec nous.",
+    title: "Ce lien ne fonctionne plus",
+    text: "Le lien de désabonnement de nos anciens courriels a été retiré. Pour quitter la liste, utilisez le lien « Abonelikten çık » au bas de notre dernier courriel.",
+    help: "Besoin d'aide ? Écrivez-nous :",
   },
   account: {
     confirmedTitle: "Votre courriel est confirmé",

@@ -3,14 +3,18 @@ import Footer from "@/components/site/Footer";
 import { navItems } from "@/components/site/nav";
 import { getSiteContent } from "@/lib/server/content";
 import RevealScript from "@/components/motion/RevealScript";
-import type { Lang } from "@/lib/i18n/config";
+import { notFound } from "next/navigation";
+import { isLang } from "@/lib/i18n/config";
 
 // Header/footer read the content bundle (feature flags, links); refresh it
 // at most once a minute on every public page, like the page data.
 export const revalidate = 60;
 
 export default async function PublicLayout({ children, params }: { children: React.ReactNode; params: Promise<{ lang: string }> }) {
-  const lang = (await params).lang as Lang;
+  // The middleware skips /api/*, so a missing API path (/api/privacy) arrives here as lang "api":
+  // a 404, not a crash in the header. The root layout's own check runs in parallel, too late.
+  const lang = (await params).lang;
+  if (!isLang(lang)) notFound();
   const content = await getSiteContent();
   return (
     <>

@@ -6,7 +6,7 @@ import { createClient } from "@supabase/supabase-js";
 // The "server-only" import makes the build fail if a Client Component ever
 // imports this file, so the service-role key can't end up in the browser
 // bundle. Use it only in route handlers / server code, and only for operations
-// that must work for anonymous visitors (e.g. subscribe / unsubscribe).
+// that must work without a signed-in user (e.g. Stripe, the prayer routes).
 export function createAdminClient() {
   const url = process.env.NEXT_PUBLIC_SUPABASE_URL;
   const serviceRoleKey = process.env.SUPABASE_SERVICE_ROLE_KEY;

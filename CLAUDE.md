@@ -7,8 +7,8 @@ here**; if a task needs a DB change, stop and ask.
 
 ## Ground rules
 
-- Data: anon key, server-side (`lib/server/public-client.ts`), ISR ~60 s. The service-role
-  client (`lib/supabase/admin.ts`) is only for Stripe and the legacy `GET /api/unsubscribe`.
+- Data: anon key, server-side (`lib/server/public-client.ts`), ISR ~60 s. The service role
+  is used only by the Stripe and prayer routes (`lib/supabase/admin.ts` and their own clients).
 - Text: every UI string lives in `lib/i18n/{tr,en,fr}.ts` (Turkish at the root, `/en`, `/fr`;
   `middleware.ts` rewrites unprefixed URLs to `/tr/...` and keeps the query).
 - Tests: `pnpm test` runs `node --test` on `lib/**/*.test.ts`, plain TypeScript with no Next or
@@ -20,8 +20,9 @@ here**; if a task needs a DB change, stop and ask.
 
 Prayer refresh cron (`/api/prayer/refresh`, `vercel.json`) and watchdog (`/api/prayer/health`,
 called by pg_net), `/api/prayer/today`, Stripe (`/donation`, `/api/checkout`,
-`/api/stripe-webhook`), `/privacy`, the unsubscribe flow below, and `/email/logo.png`
-(fetched by inboxes for every email sent from the panel).
+`/api/stripe-webhook`), `/privacy`, `/hesap-sil` (Google Play's account-deletion URL),
+`/hesap/onaylandi`, the unsubscribe flow below, and `public/email/logo.png` (fixed URL
+`https://papemosque.ca/email/logo.png`, fetched by inboxes; never rename or move it).
 
 ## Email unsubscribe (E-posta duyuruları, since 2026-12-03)
 
@@ -41,8 +42,11 @@ personal 48-hex token:
   tokens are rate limited, 53400). Logic and tests: `lib/unsubscribe/`.
 - The panel's bulk send stays locked (`email_settings.unsubscribe_live`) until this is live
   and tested; a super admin opens it in the panel, never from here.
-- Legacy: `POST /api/unsubscribe` was removed (it unsubscribed any address). `GET
-  /api/unsubscribe?email=` and `/unsubscribe/success` are still there, pending a decision.
+- Legacy, retired 2026-12-03: `/api/unsubscribe` (GET and POST unsubscribed any address it
+  was given) and `/unsubscribe/success`. The old `/admin` (Jan–Oct 2026) linked to
+  `/unsubscribe?email=`, which never existed as a page; `/unsubscribe` is now a static TR/EN/FR
+  note ("this old link no longer works") that ignores the query and removes it from the URL.
+  **Nothing unsubscribes by email address.**
 - Vercel Firewall: no custom rules, Bot Protection off, Attack Mode off (checked
   2026-12-03). Only system DDoS mitigation challenges, mostly bursts from one IP. After the
   first campaign slice, check Firewall → Traffic for challenges on `/email/*` and

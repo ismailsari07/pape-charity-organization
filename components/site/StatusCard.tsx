@@ -4,7 +4,7 @@ import { reveal } from "@/lib/reveal";
 
 type Action = { href: string; label: string; primary?: boolean } | { onClick: () => void; label: string; primary?: boolean };
 
-/** Centered message card for result pages (donation success/cancel, unsubscribe, 404, error). */
+/** Centered message card for result pages (donation success/cancel, unsubscribe pages, 404, error). */
 export default function StatusCard({ icon, eyebrow, title, children, actions }: { icon: ReactNode; eyebrow?: string; title: string; children: ReactNode; actions: Action[] }) {
   const cls = (primary?: boolean) =>
     primary

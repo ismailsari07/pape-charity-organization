@@ -205,10 +205,9 @@ export const tr = {
     back: "Tüm duyurular",
   },
   unsubscribe: {
-    title: "Abonelikten çıkıldı",
-    text: (email: string) => `${email} adresi duyuru listemizden çıkarıldı.`,
-    note: "Artık bizden e-posta duyuruları almayacaksınız.",
-    help: "Bir yanlışlık olduğunu düşünüyorsanız lütfen bizimle iletişime geçin.",
+    title: "Bu bağlantı artık çalışmıyor",
+    text: "Eski e-postalarımızdaki abonelikten çıkma bağlantısı kullanımdan kaldırıldı. Listeden çıkmak için en son e-postamızın altındaki “Abonelikten çık” bağlantısını kullanın.",
+    help: "Yardım için bize yazın:",
   },
   account: {
     confirmedTitle: "E-postanız onaylandı",

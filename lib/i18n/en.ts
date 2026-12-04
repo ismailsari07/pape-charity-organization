@@ -201,10 +201,9 @@ export const en: Dictionary = {
     back: "All announcements",
   },
   unsubscribe: {
-    title: "Unsubscribed",
-    text: (email: string) => `${email} was removed from our announcement list.`,
-    note: "You will no longer receive announcement emails from us.",
-    help: "If you think this is a mistake, please contact us.",
+    title: "This link no longer works",
+    text: "The unsubscribe link in our older emails has been retired. To leave the list, use the “Abonelikten çık” link at the bottom of our latest email.",
+    help: "Need help? Write to us:",
   },
   account: {
     confirmedTitle: "Your email is confirmed",
