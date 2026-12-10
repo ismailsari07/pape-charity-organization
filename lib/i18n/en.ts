@@ -144,6 +144,7 @@ export const en: Dictionary = {
     intro: "A reminder before every iqamah, home screen widgets, event registration and announcements. Free, with no ads.",
     appStore: "Download on the App Store",
     googlePlay: "Get it on Google Play",
+    download: "Our mosque is now in your pocket — download the app",
     features: [
       { title: "Reminders", text: "5 min before iqamah" },
       { title: "Widgets", text: "Home and lock screen" },

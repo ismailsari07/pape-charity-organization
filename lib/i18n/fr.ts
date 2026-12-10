@@ -144,6 +144,7 @@ export const fr: Dictionary = {
     intro: "Un rappel avant chaque iqama, des widgets pour l'écran d'accueil, l'inscription aux événements et les annonces. Gratuite et sans publicité.",
     appStore: "Télécharger dans l'App Store",
     googlePlay: "Disponible sur Google Play",
+    download: "Notre mosquée est maintenant dans votre poche — téléchargez l'application",
     features: [
       { title: "Rappels", text: "5 min avant l'iqama" },
       { title: "Widgets", text: "Écran d'accueil et de verrouillage" },
