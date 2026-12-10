@@ -143,6 +143,7 @@ export const fr: Dictionary = {
     title: "La mosquée Pape dans votre poche",
     intro: "Un rappel avant chaque iqama, des widgets pour l'écran d'accueil, l'inscription aux événements et les annonces. Gratuite et sans publicité.",
     appStore: "Télécharger dans l'App Store",
+    googlePlay: "Disponible sur Google Play",
     features: [
       { title: "Rappels", text: "5 min avant l'iqama" },
       { title: "Widgets", text: "Écran d'accueil et de verrouillage" },

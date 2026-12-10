@@ -143,6 +143,7 @@ export const en: Dictionary = {
     title: "Pape Mosque in your pocket",
     intro: "A reminder before every iqamah, home screen widgets, event registration and announcements. Free, with no ads.",
     appStore: "Download on the App Store",
+    googlePlay: "Get it on Google Play",
     features: [
       { title: "Reminders", text: "5 min before iqamah" },
       { title: "Widgets", text: "Home and lock screen" },

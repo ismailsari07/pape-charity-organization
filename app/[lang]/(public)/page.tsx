@@ -56,7 +56,7 @@ export default async function Home({ params }: Props) {
       <EventsSection lang={lang} events={events} />
       {burial && <ServicesSection lang={lang} burial={burial} cemeteryName={content.cemetery.name} />}
       <DonationBand lang={lang} funds={funds} />
-      <AppSection lang={lang} appStoreUrl={content.links.app_store} />
+      <AppSection lang={lang} />
       <ContactSection lang={lang} mosque={content.mosque} allLink />
     </main>
   );
