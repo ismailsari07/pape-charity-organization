@@ -1,4 +1,4 @@
-import type { Lang } from "@/lib/i18n/config";
+import type { Lang } from "./i18n/config.ts";
 
 // Store links for the home page's app section. They live here, not in the panel:
 // the panel's links.app_store belongs to the mobile app's update screen (and the

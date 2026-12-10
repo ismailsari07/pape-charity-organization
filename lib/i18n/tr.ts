@@ -148,6 +148,7 @@ export const tr = {
     intro: "Her cemaatten önce hatırlatma, ana ekran widget'ları, etkinlik kaydı ve duyurular. Ücretsiz, reklamsız.",
     appStore: "App Store'dan indirin",
     googlePlay: "Google Play'den indirin",
+    download: "Camimiz artık cebinizde — uygulamayı indirin",
     features: [
       { title: "Hatırlatmalar", text: "Cemaatten 5 dk önce" },
       { title: "Widget'lar", text: "Ana ve kilit ekranı" },
